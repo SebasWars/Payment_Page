@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script type="module" src="sctips.js"></script>
+    <title>Payment page</title>
+  </head>
+  <body class="flex justify-center items-center h-dvh bg-blue-500/10">
+    <div
+      class="payment-container inline-flex bg-blue-300 w-[55rem] h-[32rem] rounded-4xl shadow-xl/20"
+    >
+      <div
+        class="left-side flex flex-col items-start bg-blue-200/90 w-[50%] h-full rounded-l-4xl p-10"
+      >
+        <div class="logo text-4xl text-blue-900 font-semibold">
+          Mosters Inc.
+        </div>
+        <div
+          class="download-option flex items-center gap-3 pt-8 text-sm text-blue-900 cursor-pointer"
+        >
+          <i class="fa-solid fa-download" style="color: #147aff"></i>
+          <p>Download the invoice in PDF format.</p>
+        </div>
+        <div class="cart-items w-full pt-10">
+          <div class="item flex mb-8 justify-between items-baseline">
+            <div class="item-description flex flex-col">
+              <h2 class="text-lg font-semibold">Adidas Responde CL</h2>
+              <span class="inline-flex items-center text-sm text-gray-600"
+                ><p class="pr-3 border-r-2 border-gray-500">Size: 43</p>
+                <hr />
+                <p class="pl-2">Color: Beige</p></span
+              >
+            </div>
+            <h2 class="text-lg">€ 120.00</h2>
+          </div>
+
+          <div class="item flex mb-8 justify-between items-baseline">
+            <div class="item-description flex flex-col">
+              <h2 class="text-lg font-semibold">Air Jordan retro</h2>
+              <span class="inline-flex items-center text-sm text-gray-600"
+                ><p class="pr-3 border-r-2 border-gray-500">Size: 43</p>
+                <hr />
+                <p class="pl-2">Color: Beige</p></span
+              >
+            </div>
+            <h2 class="text-lg">€ 160.00</h2>
+          </div>
+        </div>
+
+        <div
+          class="discounts flex mb-4 pb-5 w-full justify-between items-baseline border-b-1 border-gray-400"
+        >
+          <div class="item-description">
+            <h2 class="text-lg font-semibold">Discount & Offers</h2>
+          </div>
+          <h2 class="text-lg">€ 00.00</h2>
+        </div>
+
+        <div class="total-and-taxes w-full">
+          <section class="tax flex justify-between items-baseline pt-2">
+            <p class="font-semibold text-lg">Tax</p>
+            <p>€ 0.00</p>
+          </section>
+          <section class="total flex justify-between items-baseline pt-2">
+            <p class="font-semibold text-lg">Total</p>
+            <p class="font-extrabold text-2xl">€ 280.00</p>
+          </section>
+        </div>
+      </div>
+
+      <div class="rigth-side bg-white w-[50%] h-full rounded-r-4xl">
+        <div class="header flex w-full justify-evenly pt-9 px-3">
+          <button class="flex items-center px-6 py-3 border rounded-lg border-blue-700 text-blue-700 hover:bg-blue-200/50 transition-colors cursor-pointer"><i class="fa-solid fa-credit-card pr-6 mr-2 border-r-2 border-gray-400" style="color: #0749bb;"></i><h1>Credit Card</h1></button>
+          <button class="flex items-center px-6 py-3 border rounded-lg border-blue-700 text-blue-700 hover:bg-blue-200/50 transition-colors cursor-pointer"><i class="fa-solid fa-building-columns pr-6 mr-2 border-r-2 border-gray-400" style="color: #0749bb;"></i><h1>Bank Tranfer</h1></button>
+        </div>
+        <form action="" class="flex flex-col px-10 pt-4">
+            <label for="card-owner" class="font-light text-gray-500 pb-1">Cardholder's Name</label>
+            <input id="card-owner" type="text" name="card-owner-name" class="px-5 py-3 mb-3 font-light text-xl text-blue-500 bg-blue-100/50 border-blue-600 border-b-2 rounded-lg outline-none" required placeholder="Sebastian Torres">
+            <label for="card-number" class="font-light text-gray-500 pb-1">Card Number</label>
+            <div class="flex items-center card-number-section px-5 py-3 mb-3 font-light text-xl text-blue-500 bg-blue-100/50 border-blue-600 border-b-2 rounded-lg">
+                <i class="fa-brands fa-cc-mastercard text-3xl mr-3" style="color: #0749bb;"></i>
+                <input id="card-number" name="card-number" type="text" maxlength="19" class="border-none outline-none" placeholder="XXXX-XXXX-XXXX-XXXX" required>
+            </div>
+            <div class="card-details flex gap-3">
+                <div class="item flex flex-col">
+                <label for="expity-input">Expiry</label>
+                <input id="expity-input" name="expity-date" class="px-5 py-3 w-full mb-3 font-light text-xl text-blue-500 bg-blue-100/50 border-blue-600 border-b-2 rounded-lg outline-none" type="text" maxlength="5" required placeholder="01/25">
+                </div>
+                <div class="item flex flex-col">
+                <label for="cvc">CVC</label>
+                <input id="cvc" name="CVC" class="px-5 py-3 w-full mb-3 font-light text-xl text-blue-500 bg-blue-100/50 border-blue-600 border-b-2 rounded-lg outline-none" type="text" maxlength="3" required placeholder="123">
+                </div>
+            </div>
+            <input type="submit" value="Buy" class="px-5 py-3 mt-5 font-light text-xl text-white bg-blue-600 border-blue-600 border-b-2 rounded-lg outline-none">
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
